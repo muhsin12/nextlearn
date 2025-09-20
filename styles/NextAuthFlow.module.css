@@ -1,0 +1,412 @@
+.container {
+  padding: 0 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.main {
+  min-height: 100vh;
+  padding: 2rem 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.currentSession {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.currentSession h2 {
+  color: #0070f3;
+  margin: 0 0 1rem 0;
+}
+
+.sessionStatus {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 8px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.6;
+}
+
+.flowDemo {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.flowDemo h2 {
+  color: #0070f3;
+  margin: 0 0 2rem 0;
+}
+
+.simulateButton {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 2rem;
+}
+
+.simulateButton:hover {
+  background: #218838;
+  transform: translateY(-2px);
+}
+
+.flowSteps {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.flowStep {
+  display: flex;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 1.5rem;
+  border-radius: 10px;
+  background: #f8f9fa;
+  opacity: 0.3;
+  transition: all 0.3s ease;
+}
+
+.flowStep.active {
+  opacity: 1;
+  background: #e3f2fd;
+  border-left: 4px solid #0070f3;
+}
+
+.stepNumber {
+  background: #0070f3;
+  color: white;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  flex-shrink: 0;
+}
+
+.stepContent {
+  flex: 1;
+}
+
+.stepContent h3 {
+  color: #0070f3;
+  margin: 0 0 0.5rem 0;
+}
+
+.stepContent p {
+  color: #666;
+  margin: 0 0 1rem 0;
+  line-height: 1.5;
+}
+
+.code {
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 1rem;
+  border-radius: 6px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.dataVisualization {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.dataVisualization h2 {
+  color: #0070f3;
+  margin: 0 0 2rem 0;
+}
+
+.dataGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.dataCard {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #0070f3;
+}
+
+.dataCard h3 {
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.dataCard pre {
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 1rem;
+  border-radius: 6px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.dataCard p {
+  color: #666;
+  font-style: italic;
+  margin: 0;
+}
+
+.cookie {
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 0.5rem;
+  border-radius: 4px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.7rem;
+  margin-bottom: 0.5rem;
+  word-break: break-all;
+}
+
+.keyDifferences {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.keyDifferences h2 {
+  color: #0070f3;
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+.comparisonTable {
+  overflow-x: auto;
+}
+
+.comparisonTable table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.comparisonTable th {
+  background: #0070f3;
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.comparisonTable td {
+  padding: 1rem;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: top;
+}
+
+.comparisonTable tr:last-child td {
+  border-bottom: none;
+}
+
+.comparisonTable tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.codeComparison {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.codeComparison h2 {
+  color: #0070f3;
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+.codeBlocks {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.codeBlock {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+}
+
+.codeBlock h3 {
+  color: #333;
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+.codeBlock pre {
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 1.5rem;
+  border-radius: 8px;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  overflow-x: auto;
+  margin: 0;
+}
+
+.navigation {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.navLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.navLink:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .title {
+    font-size: 2rem;
+  }
+  
+  .dataGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .codeBlocks {
+    grid-template-columns: 1fr;
+  }
+  
+  .flowStep {
+    flex-direction: column;
+    text-align: center;
+  }
+  
+  .stepNumber {
+    align-self: center;
+  }
+  
+  .navigation {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .comparisonTable {
+    font-size: 0.9rem;
+  }
+  
+  .comparisonTable th,
+  .comparisonTable td {
+    padding: 0.75rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .currentSession,
+  .flowDemo,
+  .dataVisualization,
+  .keyDifferences,
+  .codeComparison {
+    background: #1a1a1a;
+    color: #fff;
+  }
+  
+  .currentSession h2,
+  .flowDemo h2,
+  .dataVisualization h2,
+  .keyDifferences h2,
+  .codeComparison h2 {
+    color: #0070f3;
+  }
+  
+  .sessionStatus,
+  .dataCard,
+  .codeBlock {
+    background: #333;
+  }
+  
+  .flowStep {
+    background: #333;
+  }
+  
+  .flowStep.active {
+    background: #2a2a2a;
+  }
+  
+  .stepContent h3 {
+    color: #0070f3;
+  }
+  
+  .stepContent p {
+    color: #ccc;
+  }
+  
+  .dataCard h3,
+  .codeBlock h3 {
+    color: #fff;
+  }
+  
+  .comparisonTable table {
+    background: #1a1a1a;
+  }
+  
+  .comparisonTable td {
+    border-color: #333;
+    color: #fff;
+  }
+  
+  .comparisonTable tr:nth-child(even) {
+    background: #2a2a2a;
+  }
+}

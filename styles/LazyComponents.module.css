@@ -1,0 +1,362 @@
+/* Lazy Chart Styles */
+.chart {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.chart h3 {
+  color: #0070f3;
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+}
+
+.chartContainer {
+  display: flex;
+  align-items: end;
+  justify-content: space-around;
+  height: 200px;
+  padding: 1rem 0;
+  border-bottom: 2px solid #eaeaea;
+  margin-bottom: 1rem;
+}
+
+.chartBar {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  flex: 1;
+  max-width: 60px;
+}
+
+.bar {
+  background: linear-gradient(135deg, #0070f3 0%, #00d4ff 100%);
+  width: 40px;
+  min-height: 10px;
+  border-radius: 4px 4px 0 0;
+  animation: growUp 0.8s ease-out forwards;
+  transform-origin: bottom;
+  transform: scaleY(0);
+}
+
+@keyframes growUp {
+  to {
+    transform: scaleY(1);
+  }
+}
+
+.barLabel {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  color: #666;
+  font-weight: 500;
+}
+
+.barValue {
+  position: absolute;
+  top: -25px;
+  font-size: 0.7rem;
+  color: #333;
+  font-weight: bold;
+}
+
+.chartLoading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #0070f3;
+  font-size: 1.1rem;
+}
+
+/* Modal Styles */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+  animation: fadeIn 0.2s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal {
+  background: #fff;
+  border-radius: 10px;
+  max-width: 500px;
+  width: 90%;
+  max-height: 80vh;
+  overflow-y: auto;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateY(-50px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.modalHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.modalHeader h3 {
+  margin: 0;
+  color: #333;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  transition: all 0.2s ease;
+}
+
+.closeButton:hover {
+  background: #f5f5f5;
+  color: #333;
+}
+
+.modalContent {
+  padding: 1.5rem;
+}
+
+.modalContent ul {
+  margin: 1rem 0;
+  padding-left: 1.5rem;
+}
+
+.modalContent li {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.modalActions {
+  margin-top: 2rem;
+  text-align: center;
+}
+
+.primaryButton {
+  background: #0070f3;
+  color: white;
+  border: none;
+  padding: 0.75rem 2rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.primaryButton:hover {
+  background: #0051cc;
+}
+
+/* Dashboard Styles */
+.dashboard {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.dashboard h3 {
+  color: #0070f3;
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+}
+
+.metricsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.metric {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  text-align: center;
+  border: 1px solid #e9ecef;
+}
+
+.metricValue {
+  font-size: 2rem;
+  font-weight: bold;
+  color: #0070f3;
+  margin-bottom: 0.5rem;
+}
+
+.metricLabel {
+  color: #666;
+  font-size: 0.9rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.dashboardLoading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #0070f3;
+  font-size: 1.1rem;
+}
+
+/* Admin Panel Styles */
+.adminPanel {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  width: 100%;
+  margin: 0 auto;
+}
+
+.adminPanel h3 {
+  color: #dc3545;
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+}
+
+.adminGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 1rem;
+}
+
+.adminCard {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.adminCard h4 {
+  color: #333;
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+}
+
+.adminCard p {
+  margin: 0.5rem 0;
+  color: #666;
+}
+
+.statusGood {
+  color: #28a745 !important;
+}
+
+.adminButton {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  margin-top: 0.5rem;
+  transition: background-color 0.2s ease;
+}
+
+.adminButton:hover {
+  background: #c82333;
+}
+
+.adminLoading {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 200px;
+  color: #dc3545;
+  font-size: 1.1rem;
+}
+
+/* Common Note Style */
+.note {
+  background: #e3f2fd;
+  color: #1565c0;
+  padding: 1rem;
+  border-radius: 6px;
+  font-style: italic;
+  text-align: center;
+  margin-top: 1rem;
+  border-left: 4px solid #2196f3;
+}
+
+@media (prefers-color-scheme: dark) {
+  .chart,
+  .modal,
+  .dashboard,
+  .adminPanel {
+    background: #111;
+    border-color: #333;
+  }
+  
+  .modalHeader h3,
+  .dashboard h3,
+  .adminCard h4 {
+    color: #fff;
+  }
+  
+  .adminPanel h3 {
+    color: #ff6b6b;
+  }
+  
+  .metric,
+  .adminCard {
+    background: #1a1a1a;
+    border-color: #333;
+  }
+  
+  .metricLabel,
+  .adminCard p {
+    color: #ccc;
+  }
+  
+  .barValue {
+    color: #fff;
+  }
+  
+  .note {
+    background: #1a1a2e;
+    color: #64b5f6;
+  }
+}

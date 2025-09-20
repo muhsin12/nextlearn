@@ -1,0 +1,594 @@
+.container {
+  padding: 0 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.main {
+  min-height: 100vh;
+  padding: 2rem 0;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.title {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: white;
+  text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+}
+
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.tab {
+  background: rgba(255, 255, 255, 0.2);
+  color: white;
+  border: none;
+  padding: 1rem 1.5rem;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.tab:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+.tab.active {
+  background: white;
+  color: #667eea;
+  transform: translateY(-2px);
+}
+
+.tabContent {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.comparison h2 {
+  color: #667eea;
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+.comparisonTable {
+  overflow-x: auto;
+  margin-bottom: 3rem;
+}
+
+.comparisonTable table {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.comparisonTable th {
+  background: #667eea;
+  color: white;
+  padding: 1rem;
+  text-align: left;
+  font-weight: 600;
+}
+
+.comparisonTable td {
+  padding: 1rem;
+  border-bottom: 1px solid #e9ecef;
+  vertical-align: top;
+}
+
+.comparisonTable tr:last-child td {
+  border-bottom: none;
+}
+
+.comparisonTable tr:nth-child(even) {
+  background: #f8f9fa;
+}
+
+.recommendations h3 {
+  color: #667eea;
+  margin: 0 0 1.5rem 0;
+}
+
+.recommendationGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.recommendationCard {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
+
+.recommendationCard h4 {
+  color: #333;
+  margin: 0 0 0.5rem 0;
+}
+
+.recommendationCard p {
+  color: #667eea;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+}
+
+.recommendationCard ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.recommendationCard li {
+  color: #555;
+  margin-bottom: 0.5rem;
+  line-height: 1.4;
+}
+
+.demoSection {
+  padding: 2rem 0;
+}
+
+.demoSection h3 {
+  color: #667eea;
+  margin: 0 0 2rem 0;
+  font-size: 1.5rem;
+}
+
+.stateDisplay {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+}
+
+.stateDisplay h4 {
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.stateGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1rem;
+}
+
+.stateCard {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  border-left: 4px solid #667eea;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.stateCard strong {
+  color: #333;
+}
+
+.actionButton {
+  background: #667eea;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+  align-self: flex-start;
+}
+
+.actionButton:hover {
+  background: #5a67d8;
+}
+
+.actions {
+  margin-bottom: 2rem;
+}
+
+.actions h4 {
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.input {
+  padding: 0.75rem;
+  border: 2px solid #e1e5e9;
+  border-radius: 5px;
+  font-size: 1rem;
+  flex: 1;
+  min-width: 150px;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+.addButton {
+  background: #28a745;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  font-weight: 500;
+  transition: background-color 0.2s ease;
+}
+
+.addButton:hover {
+  background: #218838;
+}
+
+.cartItems {
+  margin-bottom: 2rem;
+}
+
+.cartItems h4 {
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.cartItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-bottom: 0.5rem;
+}
+
+.removeButton {
+  background: #dc3545;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.removeButton:hover {
+  background: #c82333;
+}
+
+.notifications {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.notification {
+  background: white;
+  padding: 1rem;
+  border-radius: 5px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  min-width: 300px;
+  border-left: 4px solid #667eea;
+}
+
+.notification.success {
+  border-left-color: #28a745;
+}
+
+.notification.error {
+  border-left-color: #dc3545;
+}
+
+.notification.warning {
+  border-left-color: #ffc107;
+}
+
+.closeButton {
+  background: none;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  color: #666;
+  padding: 0;
+  margin-left: 1rem;
+}
+
+.closeButton:hover {
+  color: #333;
+}
+
+.serverState {
+  padding: 1.5rem;
+  background: #f8f9fa;
+  border-radius: 10px;
+}
+
+.refreshButton {
+  background: #007bff;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+  transition: background-color 0.2s ease;
+}
+
+.refreshButton:hover:not(:disabled) {
+  background: #0056b3;
+}
+
+.refreshButton:disabled {
+  background: #6c757d;
+  cursor: not-allowed;
+}
+
+.error {
+  background: #f8d7da;
+  color: #721c24;
+  padding: 1rem;
+  border-radius: 5px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #dc3545;
+}
+
+.dataDisplay {
+  margin-top: 1rem;
+}
+
+.dataDisplay h4 {
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.dataDisplay pre {
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 1rem;
+  border-radius: 5px;
+  overflow-x: auto;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+}
+
+.codeExamples {
+  background: white;
+  padding: 2rem;
+  border-radius: 15px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.codeExamples h2 {
+  color: #667eea;
+  margin: 0 0 2rem 0;
+  text-align: center;
+}
+
+.codeGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+  gap: 2rem;
+}
+
+.codeBlock {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #667eea;
+}
+
+.codeBlock h3 {
+  color: #333;
+  margin: 0 0 1rem 0;
+}
+
+.codeBlock pre {
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 1.5rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.navigation {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.navLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.navLink:hover {
+  background-color: rgba(255, 255, 255, 0.3);
+  transform: translateY(-2px);
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .title {
+    font-size: 2rem;
+  }
+  
+  .tabs {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .tab {
+    width: 100%;
+    max-width: 300px;
+  }
+  
+  .stateGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .inputGroup {
+    flex-direction: column;
+    align-items: stretch;
+  }
+  
+  .input {
+    min-width: auto;
+  }
+  
+  .codeGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .recommendationGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .cartItem {
+    flex-direction: column;
+    gap: 0.5rem;
+    align-items: flex-start;
+  }
+  
+  .notifications {
+    position: relative;
+    top: auto;
+    right: auto;
+    margin-top: 2rem;
+  }
+  
+  .notification {
+    min-width: auto;
+    width: 100%;
+  }
+  
+  .navigation {
+    flex-direction: column;
+    align-items: center;
+  }
+  
+  .comparisonTable {
+    font-size: 0.9rem;
+  }
+  
+  .comparisonTable th,
+  .comparisonTable td {
+    padding: 0.75rem;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .tabContent,
+  .codeExamples {
+    background: #1a1a1a;
+    color: #fff;
+  }
+  
+  .comparison h2,
+  .codeExamples h2,
+  .demoSection h3 {
+    color: #667eea;
+  }
+  
+  .stateDisplay,
+  .codeBlock,
+  .recommendationCard,
+  .serverState {
+    background: #333;
+  }
+  
+  .stateCard,
+  .cartItem {
+    background: #2a2a2a;
+    color: #fff;
+  }
+  
+  .stateCard strong,
+  .stateDisplay h4,
+  .actions h4,
+  .cartItems h4,
+  .codeBlock h3,
+  .recommendationCard h4 {
+    color: #fff;
+  }
+  
+  .input {
+    background: #2a2a2a;
+    border-color: #555;
+    color: #fff;
+  }
+  
+  .input:focus {
+    border-color: #667eea;
+  }
+  
+  .comparisonTable table {
+    background: #1a1a1a;
+  }
+  
+  .comparisonTable td {
+    border-color: #333;
+    color: #fff;
+  }
+  
+  .comparisonTable tr:nth-child(even) {
+    background: #2a2a2a;
+  }
+  
+  .notification {
+    background: #2a2a2a;
+    color: #fff;
+  }
+  
+  .recommendationCard li {
+    color: #ccc;
+  }
+}

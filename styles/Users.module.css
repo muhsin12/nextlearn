@@ -1,0 +1,245 @@
+.container {
+  padding: 0 2rem;
+}
+
+.main {
+  min-height: 100vh;
+  padding: 4rem 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #0070f3;
+}
+
+.serverInfo {
+  margin-bottom: 3rem;
+}
+
+.serverInfo h2 {
+  color: #0070f3;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.infoGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.infoCard {
+  background: #f0f8ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  border-left: 4px solid #0070f3;
+  text-align: center;
+}
+
+.infoCard h3 {
+  margin: 0 0 1rem 0;
+  color: #333;
+  font-size: 1.1rem;
+}
+
+.infoCard p {
+  margin: 0;
+  color: #666;
+  font-size: 0.9rem;
+  word-break: break-all;
+}
+
+.usersGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.userCard {
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 1.5rem;
+  background: #fff;
+  transition: all 0.2s ease;
+}
+
+.userCard:hover {
+  border-color: #0070f3;
+  box-shadow: 0 4px 12px rgba(0, 112, 243, 0.1);
+  transform: translateY(-2px);
+}
+
+.userHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.userName {
+  margin: 0;
+  color: #333;
+  font-size: 1.3rem;
+}
+
+.online {
+  color: #28a745;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.offline {
+  color: #dc3545;
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.userInfo p {
+  margin: 0.5rem 0;
+  color: #666;
+  line-height: 1.5;
+}
+
+.userInfo strong {
+  color: #333;
+}
+
+.explanation {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 3rem 0;
+}
+
+.explanation h2 {
+  color: #0070f3;
+  margin-bottom: 1rem;
+}
+
+.explanation ul {
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+.explanation li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.explanation strong {
+  color: #333;
+}
+
+.comparison {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #eaeaea;
+  margin: 3rem 0;
+}
+
+.comparison h2 {
+  color: #0070f3;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.comparisonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.methodCard {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+}
+
+.methodCard h3 {
+  color: #0070f3;
+  margin: 0 0 1rem 0;
+  text-align: center;
+}
+
+.methodCard p {
+  margin: 0.5rem 0;
+  font-size: 0.9rem;
+}
+
+.methodCard strong {
+  color: #333;
+}
+
+.navigation {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.backLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #0070f3;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.backLink:hover {
+  background-color: #0051cc;
+}
+
+@media (prefers-color-scheme: dark) {
+  .userCard {
+    background: #111;
+    border-color: #333;
+  }
+  
+  .userName {
+    color: #fff;
+  }
+  
+  .userInfo strong {
+    color: #fff;
+  }
+  
+  .userInfo p {
+    color: #ccc;
+  }
+  
+  .infoCard {
+    background: #1a1a2e;
+  }
+  
+  .infoCard h3 {
+    color: #fff;
+  }
+  
+  .infoCard p {
+    color: #ccc;
+  }
+  
+  .explanation {
+    background: #1a1a1a;
+  }
+  
+  .comparison {
+    background: #111;
+    border-color: #333;
+  }
+  
+  .methodCard {
+    background: #1a1a1a;
+    border-color: #333;
+  }
+}

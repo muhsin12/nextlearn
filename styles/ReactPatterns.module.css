@@ -1,0 +1,499 @@
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+}
+
+.container h1 {
+  text-align: center;
+  color: #2d3748;
+  margin-bottom: 2rem;
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+.section {
+  margin-bottom: 3rem;
+  padding: 2rem;
+  background: #f7fafc;
+  border-radius: 12px;
+  border: 1px solid #e2e8f0;
+}
+
+.section h2 {
+  color: #2d3748;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+  font-weight: 600;
+  border-bottom: 2px solid #4299e1;
+  padding-bottom: 0.5rem;
+}
+
+.section p {
+  color: #4a5568;
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+  line-height: 1.6;
+}
+
+/* HOC Styles */
+.loadingSpinner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  background: #ebf8ff;
+  border-radius: 8px;
+  border: 2px solid #bee3f8;
+}
+
+.spinner {
+  width: 40px;
+  height: 40px;
+  border: 4px solid #e2e8f0;
+  border-top: 4px solid #4299e1;
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+  margin-bottom: 1rem;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.authRequired {
+  text-align: center;
+  padding: 2rem;
+  background: #fff5f5;
+  border-radius: 8px;
+  border: 2px solid #feb2b2;
+}
+
+.authRequired h3 {
+  color: #c53030;
+  margin-bottom: 1rem;
+}
+
+.authRequired button {
+  background: #e53e3e;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin-top: 1rem;
+}
+
+.authRequired button:hover {
+  background: #c53030;
+}
+
+.userProfile {
+  background: #f0fff4;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 2px solid #9ae6b4;
+}
+
+.userProfile h3 {
+  color: #22543d;
+  margin-bottom: 1rem;
+}
+
+/* Render Props Styles */
+.renderPropsExample {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.renderPropsExample h4 {
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.renderPropsExample ul {
+  list-style: none;
+  padding: 0;
+}
+
+.renderPropsExample li {
+  padding: 0.5rem;
+  background: #f7fafc;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  border-left: 3px solid #4299e1;
+}
+
+/* Toggle Styles */
+.toggleExample {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.toggleExample h4 {
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.toggleExample button {
+  background: #4299e1;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 1rem;
+  margin: 1rem;
+}
+
+.toggleExample button:hover {
+  background: #3182ce;
+}
+
+.toggleIndicator {
+  font-size: 2rem;
+  margin-top: 1rem;
+  transition: all 0.3s ease;
+}
+
+.toggleIndicator.on {
+  transform: scale(1.2);
+}
+
+.toggleIndicator.off {
+  transform: scale(0.8);
+  opacity: 0.6;
+}
+
+/* Accordion Styles */
+.accordion {
+  background: white;
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #e2e8f0;
+}
+
+.accordionItem {
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.accordionItem:last-child {
+  border-bottom: none;
+}
+
+.accordionHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.5rem;
+  cursor: pointer;
+  background: #f7fafc;
+  transition: background-color 0.2s;
+}
+
+.accordionHeader:hover {
+  background: #edf2f7;
+}
+
+.accordionHeader h4 {
+  margin: 0;
+  color: #2d3748;
+  font-size: 1.1rem;
+}
+
+.accordionIcon {
+  transition: transform 0.2s;
+  color: #4a5568;
+}
+
+.accordionIcon.open {
+  transform: rotate(180deg);
+}
+
+.accordionContent {
+  padding: 1rem 1.5rem;
+  background: white;
+  color: #4a5568;
+  line-height: 1.6;
+}
+
+/* Input Comparison Styles */
+.inputComparison {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+}
+
+.inputExample {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.inputExample h4 {
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.inputExample input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 1rem;
+  margin-bottom: 1rem;
+}
+
+.inputExample input:focus {
+  outline: none;
+  border-color: #4299e1;
+}
+
+.inputExample button {
+  background: #4299e1;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin-right: 0.5rem;
+}
+
+.inputExample button:hover {
+  background: #3182ce;
+}
+
+.inputExample p {
+  margin-top: 1rem;
+  color: #4a5568;
+  font-weight: 500;
+}
+
+/* Theme Provider Styles */
+.themeProvider {
+  padding: 1.5rem;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+}
+
+.themeProvider.light {
+  background: #ffffff;
+  color: #2d3748;
+  border: 2px solid #e2e8f0;
+}
+
+.themeProvider.dark {
+  background: #2d3748;
+  color: #ffffff;
+  border: 2px solid #4a5568;
+}
+
+.themeConsumer {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1rem;
+  border-radius: 6px;
+  backdrop-filter: blur(10px);
+}
+
+.themeConsumer h4 {
+  margin-bottom: 1rem;
+}
+
+.themeConsumer button {
+  background: #4299e1;
+  color: white;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0.5rem;
+}
+
+.themeConsumer button:hover {
+  background: #3182ce;
+}
+
+.themeConsumer input[type="color"] {
+  width: 50px;
+  height: 35px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  margin: 0.5rem;
+}
+
+/* Observer Pattern Styles */
+.observerExample {
+  background: white;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+}
+
+.observerExample h4 {
+  color: #2d3748;
+  margin-bottom: 1rem;
+}
+
+.observerControls {
+  display: flex;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.observerControls input {
+  flex: 1;
+  padding: 0.75rem;
+  border: 2px solid #e2e8f0;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+
+.observerControls button {
+  background: #38a169;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.observerControls button:hover {
+  background: #2f855a;
+}
+
+.observerMessages {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 6px;
+  padding: 0.5rem;
+}
+
+.observerMessage {
+  padding: 0.5rem;
+  background: #f0fff4;
+  border-left: 3px solid #38a169;
+  margin-bottom: 0.5rem;
+  border-radius: 4px;
+  font-size: 0.9rem;
+}
+
+/* Code Example Styles */
+.codeExample {
+  background: #1a202c;
+  border-radius: 8px;
+  padding: 1.5rem;
+  margin-top: 1.5rem;
+  overflow-x: auto;
+}
+
+.codeExample h3 {
+  color: #63b3ed;
+  margin-bottom: 1rem;
+  font-size: 1.2rem;
+}
+
+.codeExample pre {
+  color: #e2e8f0;
+  font-family: 'Fira Code', 'Monaco', 'Consolas', monospace;
+  font-size: 0.875rem;
+  line-height: 1.5;
+  margin: 0;
+  white-space: pre-wrap;
+}
+
+/* Best Practices Styles */
+.bestPractices {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  color: white;
+  padding: 2rem;
+  border-radius: 12px;
+  margin-top: 3rem;
+}
+
+.bestPractices h2 {
+  text-align: center;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+  border-bottom: 2px solid rgba(255, 255, 255, 0.3);
+  padding-bottom: 1rem;
+}
+
+.practiceGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.practiceCard {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 1.5rem;
+  border-radius: 8px;
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.practiceCard h3 {
+  margin-bottom: 1rem;
+  font-size: 1.3rem;
+}
+
+.practiceCard p {
+  margin-bottom: 0.5rem;
+  line-height: 1.5;
+}
+
+.practiceCard strong {
+  color: #ffd700;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  
+  .section {
+    padding: 1rem;
+  }
+  
+  .inputComparison {
+    grid-template-columns: 1fr;
+  }
+  
+  .observerControls {
+    flex-direction: column;
+  }
+  
+  .practiceGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Animation Classes */
+.fadeIn {
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

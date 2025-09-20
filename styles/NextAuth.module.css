@@ -1,0 +1,369 @@
+.container {
+  padding: 0 2rem;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+}
+
+.main {
+  min-height: 100vh;
+  padding: 4rem 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.authCard {
+  background: white;
+  padding: 3rem;
+  border-radius: 20px;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.1);
+  max-width: 600px;
+  width: 100%;
+}
+
+.title {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #333;
+}
+
+.comparison {
+  background: #f0f8ff;
+  padding: 2rem;
+  border-radius: 15px;
+  margin-bottom: 2rem;
+  border-left: 4px solid #0070f3;
+}
+
+.comparison h3 {
+  margin: 0 0 1rem 0;
+  color: #0070f3;
+  text-align: center;
+}
+
+.comparisonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}
+
+.feature {
+  background: white;
+  padding: 1rem;
+  border-radius: 8px;
+  text-align: center;
+}
+
+.feature h4 {
+  margin: 0 0 0.5rem 0;
+  color: #28a745;
+  font-size: 0.9rem;
+}
+
+.feature p {
+  margin: 0;
+  color: #666;
+  font-size: 0.8rem;
+}
+
+.demoSection {
+  background: #f8f9fa;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 2rem;
+  border-left: 4px solid #0070f3;
+}
+
+.demoSection h3 {
+  margin: 0 0 1rem 0;
+  color: #0070f3;
+}
+
+.demoButtons {
+  display: flex;
+  gap: 1rem;
+}
+
+.demoButton {
+  flex: 1;
+  padding: 0.75rem 1rem;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 0.9rem;
+  transition: all 0.2s ease;
+}
+
+.demoButton:hover {
+  background: #0051cc;
+  transform: translateY(-2px);
+}
+
+.form {
+  margin-bottom: 2rem;
+}
+
+.error {
+  background: #fee;
+  color: #c33;
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  border-left: 4px solid #c33;
+}
+
+.inputGroup {
+  margin-bottom: 1.5rem;
+}
+
+.inputGroup label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #333;
+}
+
+.input {
+  width: 100%;
+  padding: 0.75rem;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  outline: none;
+  border-color: #0070f3;
+}
+
+.submitButton {
+  width: 100%;
+  padding: 1rem;
+  background: #0070f3;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  margin-bottom: 1rem;
+}
+
+.submitButton:hover:not(:disabled) {
+  background: #0051cc;
+  transform: translateY(-2px);
+}
+
+.submitButton:disabled {
+  background: #ccc;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.oauthSection {
+  margin-bottom: 2rem;
+}
+
+.divider {
+  text-align: center;
+  margin: 2rem 0;
+  position: relative;
+}
+
+.divider::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: #e1e5e9;
+}
+
+.divider span {
+  background: white;
+  padding: 0 1rem;
+  color: #666;
+  font-size: 0.9rem;
+}
+
+.oauthProviders {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.oauthButton {
+  width: 100%;
+  padding: 1rem;
+  background: #f8f9fa;
+  color: #666;
+  border: 2px solid #e1e5e9;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: not-allowed;
+  transition: all 0.2s ease;
+}
+
+.oauthButton:not(:disabled) {
+  background: #fff;
+  color: #333;
+  cursor: pointer;
+}
+
+.oauthButton:not(:disabled):hover {
+  border-color: #0070f3;
+  transform: translateY(-2px);
+}
+
+.nextAuthFeatures {
+  background: #e8f5e8;
+  padding: 2rem;
+  border-radius: 15px;
+  margin-bottom: 2rem;
+  border-left: 4px solid #28a745;
+}
+
+.nextAuthFeatures h3 {
+  color: #2e7d32;
+  margin: 0 0 1rem 0;
+}
+
+.nextAuthFeatures ul {
+  margin: 0;
+  padding-left: 1.5rem;
+}
+
+.nextAuthFeatures li {
+  margin-bottom: 0.75rem;
+  color: #2e7d32;
+  line-height: 1.5;
+}
+
+.codeExample {
+  background: #1a1a1a;
+  padding: 2rem;
+  border-radius: 15px;
+  margin-bottom: 2rem;
+}
+
+.codeExample h4 {
+  color: #fff;
+  margin: 0 0 1rem 0;
+}
+
+.code {
+  background: transparent;
+  color: #00ff41;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  margin: 0;
+  overflow-x: auto;
+}
+
+.navigation {
+  display: flex;
+  gap: 1rem;
+  justify-content: center;
+}
+
+.backLink,
+.homeLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #6c757d;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  transition: all 0.2s ease;
+}
+
+.backLink:hover,
+.homeLink:hover {
+  background-color: #5a6268;
+  transform: translateY(-2px);
+}
+
+.homeLink {
+  background-color: #28a745;
+}
+
+.homeLink:hover {
+  background-color: #218838;
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 0 1rem;
+  }
+  
+  .authCard {
+    padding: 2rem;
+    margin: 1rem 0;
+  }
+  
+  .title {
+    font-size: 2rem;
+  }
+  
+  .demoButtons {
+    flex-direction: column;
+  }
+  
+  .comparisonGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .navigation {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (prefers-color-scheme: dark) {
+  .authCard {
+    background: #1a1a1a;
+    color: #fff;
+  }
+  
+  .title {
+    color: #fff;
+  }
+  
+  .inputGroup label {
+    color: #fff;
+  }
+  
+  .input {
+    background: #333;
+    border-color: #555;
+    color: #fff;
+  }
+  
+  .input:focus {
+    border-color: #0070f3;
+  }
+  
+  .feature {
+    background: #333;
+  }
+  
+  .feature h4 {
+    color: #fff;
+  }
+  
+  .feature p {
+    color: #ccc;
+  }
+  
+  .divider span {
+    background: #1a1a1a;
+    color: #ccc;
+  }
+}

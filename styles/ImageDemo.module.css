@@ -1,0 +1,278 @@
+.container {
+  padding: 0 2rem;
+}
+
+.main {
+  min-height: 100vh;
+  padding: 4rem 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #0070f3;
+}
+
+.section {
+  margin-bottom: 4rem;
+}
+
+.section h2 {
+  color: #0070f3;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.imageGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.imageCard {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: all 0.2s ease;
+}
+
+.imageCard:hover {
+  border-color: #0070f3;
+  box-shadow: 0 4px 12px rgba(0, 112, 243, 0.1);
+}
+
+.imageCard h3 {
+  color: #333;
+  margin: 0 0 1rem 0;
+  font-size: 1.2rem;
+}
+
+.imageWrapper {
+  margin-bottom: 1rem;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f8f9fa;
+}
+
+.optimizedImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.responsiveImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.placeholderImage {
+  width: 100%;
+  height: 200px;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 2rem;
+}
+
+.placeholderImage p {
+  margin: 0.5rem 0 0 0;
+  font-size: 1rem;
+  opacity: 0.9;
+}
+
+.imageInfo {
+  background: #f8f9fa;
+  padding: 1rem;
+  border-radius: 6px;
+  margin-top: 1rem;
+}
+
+.imageInfo p {
+  margin: 0.25rem 0;
+  font-size: 0.9rem;
+  color: #666;
+}
+
+.imageInfo strong {
+  color: #333;
+}
+
+.comparison {
+  background: #f0f8ff;
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 4rem;
+}
+
+.comparison h2 {
+  color: #0070f3;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.comparisonGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+}
+
+.comparisonCard {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 10px;
+  border: 1px solid #e9ecef;
+}
+
+.comparisonCard h3 {
+  color: #333;
+  margin: 0 0 1.5rem 0;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.featureList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.featureList li {
+  padding: 0.5rem 0;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+.codeExamples {
+  margin-bottom: 4rem;
+}
+
+.codeExamples h2 {
+  color: #0070f3;
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.codeCard {
+  background: #fff;
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-bottom: 2rem;
+}
+
+.codeCard h3 {
+  color: #333;
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+}
+
+.codeBlock {
+  background: #1a1a1a;
+  color: #00ff41;
+  padding: 1.5rem;
+  border-radius: 8px;
+  overflow-x: auto;
+  font-family: 'Monaco', 'Courier New', monospace;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.explanation {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 10px;
+  margin-bottom: 4rem;
+}
+
+.explanation h2 {
+  color: #0070f3;
+  margin-bottom: 2rem;
+  text-align: center;
+}
+
+.benefitsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+}
+
+.benefitCard {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  border: 1px solid #e9ecef;
+  text-align: center;
+}
+
+.benefitCard h4 {
+  color: #333;
+  margin: 0 0 1rem 0;
+  font-size: 1.1rem;
+}
+
+.benefitCard p {
+  color: #666;
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.navigation {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.backLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #0070f3;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.backLink:hover {
+  background-color: #0051cc;
+}
+
+@media (prefers-color-scheme: dark) {
+  .imageCard,
+  .comparisonCard,
+  .codeCard,
+  .benefitCard {
+    background: #111;
+    border-color: #333;
+  }
+  
+  .imageCard h3,
+  .comparisonCard h3,
+  .codeCard h3,
+  .benefitCard h4 {
+    color: #fff;
+  }
+  
+  .imageInfo {
+    background: #1a1a1a;
+  }
+  
+  .imageInfo strong,
+  .benefitCard p {
+    color: #ccc;
+  }
+  
+  .comparison,
+  .explanation {
+    background: #1a1a1a;
+  }
+}

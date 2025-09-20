@@ -1,0 +1,247 @@
+.container {
+  padding: 0 2rem;
+}
+
+.main {
+  min-height: 100vh;
+  padding: 4rem 0;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.pageTitle {
+  font-size: 3rem;
+  margin-bottom: 2rem;
+  text-align: center;
+  color: #0070f3;
+}
+
+.buildInfo {
+  background: #f0f8ff;
+  padding: 1.5rem;
+  border-radius: 10px;
+  margin-bottom: 3rem;
+  border-left: 4px solid #0070f3;
+}
+
+.buildInfo p {
+  margin: 0.5rem 0;
+  font-size: 1rem;
+}
+
+.productsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 2rem;
+  margin-bottom: 3rem;
+}
+
+.productCard {
+  border: 1px solid #eaeaea;
+  border-radius: 10px;
+  padding: 1.5rem;
+  transition: all 0.2s ease;
+  background: #fff;
+}
+
+.productCard:hover {
+  border-color: #0070f3;
+  box-shadow: 0 4px 12px rgba(0, 112, 243, 0.1);
+  transform: translateY(-2px);
+}
+
+.productLink {
+  text-decoration: none;
+  color: inherit;
+  display: block;
+}
+
+.productName {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.productPrice {
+  font-size: 1.8rem;
+  font-weight: bold;
+  color: #0070f3;
+  margin-bottom: 0.5rem;
+}
+
+.productCategory {
+  background: #f0f8ff;
+  color: #0070f3;
+  padding: 0.25rem 0.75rem;
+  border-radius: 20px;
+  font-size: 0.9rem;
+  display: inline-block;
+  margin-bottom: 1rem;
+}
+
+.productDescription {
+  color: #666;
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+.stockStatus {
+  margin-top: 1rem;
+}
+
+.inStock {
+  color: #28a745;
+  font-weight: 500;
+}
+
+.outOfStock {
+  color: #dc3545;
+  font-weight: 500;
+}
+
+/* Product Detail Page Styles */
+.productDetail {
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.productHeader {
+  text-align: center;
+  margin-bottom: 3rem;
+  padding-bottom: 2rem;
+  border-bottom: 1px solid #eaeaea;
+}
+
+.productTitle {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.productContent {
+  margin-bottom: 3rem;
+}
+
+.productInfo h2 {
+  color: #0070f3;
+  margin-bottom: 1rem;
+}
+
+.productInfo h3 {
+  color: #333;
+  margin: 2rem 0 1rem 0;
+}
+
+.productInfo p {
+  font-size: 1.1rem;
+  line-height: 1.8;
+  color: #666;
+  margin-bottom: 1.5rem;
+}
+
+.specsList {
+  list-style: none;
+  padding: 0;
+  margin: 1rem 0 2rem 0;
+}
+
+.specsList li {
+  background: #f8f9fa;
+  padding: 0.75rem 1rem;
+  margin-bottom: 0.5rem;
+  border-radius: 5px;
+  border-left: 3px solid #0070f3;
+}
+
+.addToCartBtn {
+  background: #0070f3;
+  color: white;
+  border: none;
+  padding: 1rem 2rem;
+  font-size: 1.1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+  margin-top: 1rem;
+}
+
+.addToCartBtn:hover {
+  background: #0051cc;
+}
+
+.explanation {
+  background: #f8f9fa;
+  padding: 2rem;
+  border-radius: 10px;
+  margin: 3rem 0;
+}
+
+.explanation h2 {
+  color: #0070f3;
+  margin-bottom: 1rem;
+}
+
+.explanation ul {
+  margin: 1rem 0;
+  padding-left: 2rem;
+}
+
+.explanation li {
+  margin-bottom: 0.5rem;
+  line-height: 1.6;
+}
+
+.explanation strong {
+  color: #333;
+}
+
+.navigation {
+  margin-top: 3rem;
+  text-align: center;
+}
+
+.backLink {
+  display: inline-block;
+  padding: 0.75rem 1.5rem;
+  background-color: #0070f3;
+  color: white;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background-color 0.2s ease;
+}
+
+.backLink:hover {
+  background-color: #0051cc;
+}
+
+@media (prefers-color-scheme: dark) {
+  .productCard {
+    background: #111;
+    border-color: #333;
+  }
+  
+  .productName {
+    color: #fff;
+  }
+  
+  .productTitle {
+    color: #fff;
+  }
+  
+  .productInfo h2,
+  .productInfo h3 {
+    color: #fff;
+  }
+  
+  .productInfo p {
+    color: #ccc;
+  }
+  
+  .explanation {
+    background: #1a1a1a;
+  }
+  
+  .buildInfo {
+    background: #1a1a2e;
+  }
+}
